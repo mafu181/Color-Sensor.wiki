@@ -8,9 +8,8 @@ perform color measurement. It has high sensitivity, wide dynamic range and infra
 Minimize the effects of IR and UV spectral components to produce accurate color measurements. And
 with ambient light intensity detection and shieldable interrupt. Communication via I2C interface.
             
-Specifications
-Sensor
-Specifications
+## Specifications
+### Sensor Specifications
 *  Product Category: Light to Digital Converters/TCS34725FN
 *  Peak Wavelength: 525 nm
 *  Maxi mum Operating Frequency: 400 kHz
