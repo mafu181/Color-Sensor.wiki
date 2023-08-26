@@ -1,4 +1,4 @@
-### **TSC 3475 color sensor**
+### **TSC3475FN color sensor**
 
 
 This module is the core color sensor of the TCS34725FN color light digitizer of AMS AG. The sensor
