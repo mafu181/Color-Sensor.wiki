@@ -1,10 +1,10 @@
-### **TSC3475FN color sensor**
+### **TSC3475FN Color Sensor**
 
 
 This module is the core color sensor of the TCS34725FN color light digitizer of AMS AG. The sensor
-provides digital output of red, green, blue (RGB) and clear light sensing values. The integrated infrared
+provides digital output of red, green, blue (RGB), and clear light sensing values. The integrated infrared
 blocking filter can minimize the infrared spectral components of the incident light, and can accurately
-perform color measurement. It has high sensitivity, wide dynamic range and infrared blocking filter.
+perform color measurement. It has high sensitivity, wide dynamic range, and an infrared blocking filter.
 Minimize the effects of IR and UV spectral components to produce accurate color measurements. And
 with ambient light intensity detection and shieldable interrupt. Communication via I2C interface.
             
@@ -33,3 +33,13 @@ with ambient light intensity detection and shieldable interrupt. Communication v
 * Withstand Current: Less Than 1000MAWithstand Current: Less Than 1000MA
 * Line Sequence: RedLine Sequence: Red--Positive Power Supply; BlackPositive Power Supply; Black--Negative Power Supply; GreenNegative Power Supply; Green--I2C Data I2C Data Input; BlueInput; Blue--I2C Clock Input; YellowI2C Clock Input; Yellow--Interrupt Output; OrangeInterrupt Output; Orange--Light Emitting Diode.Light Emitting Diode.
 
+
+### Ocean Interface Cable Specifications
+* Cable Specifications: 22AWG
+* Material: Silicone
+* Length: 21cm
+* Withstand Voltage: Less Than 50V
+* Withstand Current: Less Than 1000MA
+* Line Sequence: Red Positive Power Supply; Black Negative Power Supply; Green I2C Data
+* Input; Blue I2C Clock Input; Yellow Interrupt Output; Orange Light Emitting Diode.
+* Test Code
