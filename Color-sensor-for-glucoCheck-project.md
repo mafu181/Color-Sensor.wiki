@@ -1,4 +1,4 @@
-### TSC 3475 color sensor
+### **TSC 3475 color sensor**
 
 
 This module is the core color sensor of the TCS34725FN color light digitizer of AMS AG. The sensor
@@ -33,4 +33,4 @@ Specifications
 *  Withstand Voltage: LeWithstand Voltage: Less Than 50Vss Than 50V
 *  Withstand Current: Less Than 1000MAWithstand Current: Less Than 1000MA
 *  Line Sequence: RedLine Sequence: Red--Positive Power Supply; BlackPositive Power Supply; Black--Negative Power Supply; GreenNegative Power Supply; Green--I2C Data I2C Data Input; BlueInput; Blue--I2C Clock Input; YellowI2C Clock Input; Yellow--Interrupt Output; OrangeInterrupt Output; Orange--Light Emitting Diode.Light Emitting Diode.
-* 
+
