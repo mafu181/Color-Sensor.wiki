@@ -1,0 +1,1 @@
+### How to connect the color sensor with Raspberry Pi
