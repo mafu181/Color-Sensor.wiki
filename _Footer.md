@@ -1,1 +1,1 @@
-### How to connect the color sensor with Raspberry Pi
+### TCS3475FN RGB Color Sensor
