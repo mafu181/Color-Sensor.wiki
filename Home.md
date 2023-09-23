@@ -1,5 +1,5 @@
-****Welcome to the Color-Sensor wiki!
-For doing this experiment, all the things that we will need are:
+
+### For doing this experiment, all the things that we will need are:
 1. Monitor
 2. Mouse
 3. Keyboard
