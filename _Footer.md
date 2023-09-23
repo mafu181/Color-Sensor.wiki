@@ -1,1 +1,0 @@
-### TCS3475FN RGB Color Sensor
